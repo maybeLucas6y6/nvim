@@ -10,7 +10,7 @@ return {
     animation = false,
     auto_hide = false,
   },
-  version = "^1.0.0",   -- optional: only update when a new 1.x version is released
+  -- version = "^1.0.0",   -- optional: only update when a new 1.x version is released
   keys = {
     { mode = { "n" }, "<A-,>", vim.cmd.BufferPrevious,     noremap = true, silent = true, desc = "Switch to previous buffer" },
     { mode = { "n" }, "<A-.>", vim.cmd.BufferNext,         noremap = true, silent = true, desc = "Switch to next buffer" },
